@@ -4,6 +4,7 @@ permalink: /publications/
 layout: publications_cat 
 category: publications
 author_profile: true
+classes: wide
 ---
 
 Below is a list of current refereed publications I am an author on. Asterixes indicate I am the first author.

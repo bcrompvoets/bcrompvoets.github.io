@@ -2,6 +2,7 @@
 title: Research
 permalink: /research/
 layout: archive
+classes: wide
 ---
 
 <h1> How efficently do stars form? </h1>

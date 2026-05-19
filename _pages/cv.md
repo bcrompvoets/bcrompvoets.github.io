@@ -3,6 +3,7 @@ title: CV
 permalink: /cv/
 cvfile: /assets/files/CV.pdf
 layout: cv
+classes: wide
 ---
 <a href="{{ site.baseurl }}{{ page.cvfile }}"><button class="button"><span>Full CV Available Here</span></button></a>
  <!-- style="text-decoration:none"  -->

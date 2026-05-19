@@ -1,6 +1,7 @@
 ---
 title: About Me
 permalink: /about/
+classes: wide
 ---
 
 Hello! I am happy to see you've stumbled upon my page! I'm a PhD candidate at the University of Victoria studying under <a href="https://astroherzberg.org/people/helen-kirk/">Dr. Helen Kirk</a> of the Dominion Astrophysical Observatory/NRC - Herzberg. Specifically, my research focuses on the utilization of different machine learning models to identify Young Stellar Objects in James Webb Space Telescope data, and from there to learn more about the impact of environments on star formation. We analyze not only column density, but how the method of star formation (triggered vs quiescent) impacts the number and type of YSOs formed.

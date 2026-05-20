@@ -23,7 +23,7 @@ github_username: bcrompvoets
 orcID: 0000-0001-8900-5550
 linkedin_username: breanna-crompvoets
 
-minimal_mistakes_skin: air #default contrast
+minimal_mistakes_skin: default #default contrast
 search: true
 
 # Build settings

@@ -1,3 +1,9 @@
+:root{
+  --bg_col: #FAFAFA;
+  --text_col: #b69f64;
+  --outline_col: #b69f64;
+}
+
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -15,8 +21,8 @@ body {
 .button {
     border-radius: 12px;
     outline: solid;
-    background-color: #FAFAFA;
-    outline-color: #E8DCBE;
+    background-color: var(--bg_col);
+    outline-color: var(--outline_col);
     border: none;
     padding: 20px;
     width: 100%;
@@ -51,8 +57,8 @@ body {
 .half-text-button {
     border-radius: 12px;
     outline: solid;
-    background-color: #FAFAFA;
-    outline-color: #EADEA6;
+    background-color: var(--bg_col);
+    outline-color: var(--outline_col);
     border: none;
     /* flex: 1; additionally, equal width */
     padding: 1em;
@@ -114,6 +120,7 @@ body {
     padding: 0.5rem 1rem;
     background-color: #007bff;
     color: #fff;
+    outline-color: var(--outline_col);
     text-decoration: none;
     border-radius: 0.25rem;
     font-size: 1rem;

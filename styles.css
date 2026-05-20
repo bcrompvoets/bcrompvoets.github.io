@@ -118,8 +118,8 @@ body {
   .ads-button {
     display: inline-block;
     padding: 0.5rem 1rem;
-    background-color: #007bff;
-    color: #fff;
+    background-color: var(--bg_col);
+    color: var(--text_col);
     outline-color: var(--outline_col);
     outline: solid;
     text-decoration: none;
@@ -129,7 +129,7 @@ body {
     transition: background-color 0.3s ease;
   }
   
-  .ads-button:hover {
+  /* .ads-button:hover {
     background-color: #0056b3;
-  }
+  } */
   

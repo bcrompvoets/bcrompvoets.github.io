@@ -1,7 +1,10 @@
 :root{
-  --bg_col: #FAFAFA;
-  --text_col: #b69f64;
-  --outline_col: #b69f64;
+  --bg_col: #EADFCB;
+  --text_col: #9888A0;
+  --outline_col: #9888A0;
+  --highlight_col: #E49D59;
+  --accent_col_light: #AFB072;
+  --accent_col_dark: #48492E;
 }
 
 body {
@@ -130,10 +133,12 @@ body {
   }
   
   .ads-button:hover {
-    color: #0056b3;
+    color: var(--highlight_col);
     background-color: var(--bg_col);
-    outline-color: var(--outline_col);
+    outline-color: var(--highlight_col);
     outline: solid;
-    border-radius: 0.35rem;
+    border-radius: 0.25rem;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
   }
   

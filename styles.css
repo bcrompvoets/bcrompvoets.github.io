@@ -1,7 +1,7 @@
 :root{
   --bg_col: #fafafa;
-  --text_col: #4A4B49;
-  --outline_col: #4A4B49;
+  --text_col: #000000;
+  --outline_col: #444444;
   --highlight_col: #E49D59;
   --accent_col_light: #AFB072;
   --accent_col_dark: #48492E;
@@ -62,8 +62,8 @@ body {
     border-radius: 12px;
     outline: solid;
     background-color: var(--bg_col);
-    outline-color: #000000;
-    color: #000000;
+    outline-color: var(--outline_col);
+    color: var(--text_col);
     border: none;
     padding: 1em;
     width: 48%;
@@ -139,4 +139,14 @@ a.ads-button:hover {
   border-radius: 0.25rem;
   text-decoration: none;
   padding: 0.5rem 1rem;
+}
+
+
+.masthead {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-image: url('/assets/images/sagb2_miri.jpeg');
+    background-size: cover;
+    background-position: center;
 }

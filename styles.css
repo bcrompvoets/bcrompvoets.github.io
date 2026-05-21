@@ -1,5 +1,5 @@
 :root{
-  --bg_col: #EADFCB;
+  --bg_col: #fafafa;
   --text_col: #9888A0;
   --outline_col: #9888A0;
   --highlight_col: #E49D59;
@@ -62,6 +62,7 @@ body {
     outline: solid;
     background-color: var(--bg_col);
     outline-color: var(--outline_col);
+    color: var(--text_col);
     border: none;
     /* flex: 1; additionally, equal width */
     padding: 1em;

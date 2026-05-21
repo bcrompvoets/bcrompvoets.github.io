@@ -142,11 +142,11 @@ a.ads-button:hover {
 }
 
 
-.masthead {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background-image: url('/assets/images/sagb2_miri.jpeg');
-    background-size: cover;
-    background-position: center;
+body.masthead {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-image: url('/assets/images/sagb2_miri.jpeg');
+  background-size: cover;
+  background-position: center;
 }

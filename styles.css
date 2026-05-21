@@ -117,7 +117,7 @@ body {
   align-items: center;
 }
 
-.ads-button {
+a.ads-button {
   display: inline-block;
   padding: 0.5rem 1rem;
   background-color: var(--bg_col);
@@ -131,7 +131,7 @@ body {
   transition: background-color 0.3s ease;
 }
 
-.ads-button:hover {
+a.ads-button:hover {
   color: var(--highlight_col);
   background-color: var(--bg_col);
   outline-color: var(--highlight_col);

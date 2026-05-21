@@ -142,7 +142,7 @@ a.ads-button:hover {
 }
 
 
-body .masthead {
+/* body .masthead {
   position: sticky;
   top: 0;
   z-index: 100;
@@ -154,4 +154,4 @@ body .masthead {
 body .masthead__inner-wrap {
   padding: 20px 20px;
   position: relative;
-}
+} */

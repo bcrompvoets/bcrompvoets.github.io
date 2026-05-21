@@ -26,6 +26,7 @@ body {
     outline: solid;
     background-color: var(--bg_col);
     outline-color: var(--outline_col);
+    color: var(--text_col);
     border: none;
     padding: 20px;
     width: 100%;
@@ -64,16 +65,13 @@ body {
     outline-color: var(--outline_col);
     color: var(--text_col);
     border: none;
-    /* flex: 1; additionally, equal width */
     padding: 1em;
     width: 48%;
     height: 450px;
     margin: auto;
-    /* flex: 1 1 30%; Each section takes up half of the container */
     box-sizing: border-box;
     padding: 0px 10px 20px 10px;
     box-shadow: 0px 0px 10px rgba(0,0,0,0.2);
-    /* 8px 16px 0 rgba(0,0,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.2); */
 }
 
 .container {
@@ -105,41 +103,40 @@ body {
 
 
 .archive__item {
-    margin-bottom: 20rem; /* Add spacing between posts */
-  }
-  
-  .archive__item-image {
-    flex: 3;
-  }
-  
-  .archive__item-details {
-    flex: 2;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-  }
-  
-  .ads-button {
-    display: inline-block;
-    padding: 0.5rem 1rem;
-    background-color: var(--bg_col);
-    color: var(--text_col);
-    outline-color: var(--outline_col);
-    outline: solid;
-    text-decoration: none;
-    border-radius: 0.25rem;
-    font-size: 1rem;
-    font-weight: bold;
-    transition: background-color 0.3s ease;
-  }
-  
-  .ads-button:hover {
-    color: var(--highlight_col);
-    background-color: var(--bg_col);
-    outline-color: var(--highlight_col);
-    outline: solid;
-    border-radius: 0.25rem;
-    text-decoration: none;
-    padding: 0.5rem 1rem;
-  }
-  
+  margin-bottom: 20rem; /* Add spacing between posts */
+}
+
+.archive__item-image {
+  flex: 3;
+}
+
+.archive__item-details {
+  flex: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ads-button {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: var(--bg_col);
+  color: var(--text_col);
+  outline-color: var(--outline_col);
+  outline: solid;
+  text-decoration: none;
+  border-radius: 0.25rem;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.ads-button:hover {
+  color: var(--highlight_col);
+  background-color: var(--bg_col);
+  outline-color: var(--highlight_col);
+  outline: solid;
+  border-radius: 0.25rem;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+}

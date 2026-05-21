@@ -1,1 +1,1 @@
-This website was adapted from the [Minimal Mistakes Jekyll theme](https://github.com/mmistakes/minimal-mistakes). The live site can be accessed at [bcrompvoets.github.io].
+This website was adapted from the [Minimal Mistakes Jekyll theme](https://github.com/mmistakes/minimal-mistakes). The live site can be accessed at [bcrompvoets.github.io](bcrompvoets.github.io).

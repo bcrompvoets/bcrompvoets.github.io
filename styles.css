@@ -1,7 +1,7 @@
 :root{
   --bg_col: #fafafa;
-  --text_col: #9888A0;
-  --outline_col: #9888A0;
+  --text_col: #4A4B49;
+  --outline_col: #4A4B49;
   --highlight_col: #E49D59;
   --accent_col_light: #AFB072;
   --accent_col_dark: #48492E;
@@ -62,7 +62,8 @@ body {
     border-radius: 12px;
     outline: solid;
     background-color: var(--bg_col);
-    outline-color: var(--outline_col);
+    outline-color: #000000;
+    color: #000000;
     border: none;
     padding: 1em;
     width: 48%;

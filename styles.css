@@ -150,3 +150,7 @@ body.masthead {
   background-size: cover;
   background-position: center;
 }
+
+body .masthead__inner-wrap {
+  padding: 0 20px;
+}

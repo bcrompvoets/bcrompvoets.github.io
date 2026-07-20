@@ -1,34 +1,187 @@
----
-# You don't need to edit this file, it's empty on purpose.
-# Edit theme's home layout instead if you wanna make some changes
-# See: https://jekyllrb.com/docs/themes/#overriding-theme-defaults
-layout: home
-author_profile: false 
-# classes: wide
----
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta name="google-site-verification" content="5Cl1qilagpNYGDpSFztG240S4WXUH6CZMbinr5fo4no"/>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta property="og:title" content="B.L. Crompvoets">
-    <meta property="og:image" content="https://bcrompvoets.github.io/assets/images/astro_bio_pic.jpg"> 
-    
-    <title>Home</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
+<!DOCTYPE HTML>
+<!--
+	Forty by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Breanna Crompvoets</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+    	<meta name="google-site-verification" content="5Cl1qilagpNYGDpSFztG240S4WXUH6CZMbinr5fo4no"/>
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
 
-  <div class="container">
-    <div class="half-image">
-      <img src="/assets/images/astro_bio_pic.jpg" alt="Image of Breanna Crompvoets in front of a telescope">
-    </div>
-    <div class="half-text">
-      <h1 style="text-align: center;">Welcome to My Website</h1>
-      <p style="text-align: center;">I'm Breanna Crompvoets, a PhD candidate and NSERC Scholar at the University of Victoria.</p>
-    </div>
-  </div>
+		<!-- Wrapper -->
+			<div id="wrapper">
 
-</body>
+				<!-- Header -->
+					<header id="header" class="alt">
+						<a href="index.html" class="logo"><strong>Crompvoets</strong></a>
+							 <!-- <span>by HTML5 UP</span></a> -->
+						<nav>
+							<a href="#menu">Menu</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<ul class="links">
+							<li><a href="index.html">Home</a></li>
+							<li><a href="research.html">Research</a></li>
+							<li><a href="outreach.html">Outreach</a></li>
+							<li><a href="cv.html">CV</a></li>
+						</ul>
+					</nav>
+
+				<!-- Banner -->
+					<section id="banner" class="major">
+						<video autoplay loop muted playsinline id="banner-video">
+							<source src="assets/images/stellar_flyby_2.mp4" type="video/mp4">
+						</video>
+						<div class="inner">
+							<header class="major">
+								<h1>Hi, my name is Breanna Crompvoets</h1>
+							</header>
+							<div class="content">
+								<p>PhD Candidate and NSERC Scholar at the University of Victoria</p>
+								<ul class="actions">
+									<li><a href="cv.html" class="button next scrolly">View my CV</a></li>
+								</ul>
+							</div>
+						</div>
+					</section>
+
+				<!-- Main -->
+					<div id="main">
+
+						<!-- Two  (About Me) -->
+							<section id="two">
+								<div class="inner">
+									<header class="major centered">
+										<h2>About Me</h2>
+									</header>
+									<div class="about-flex">
+										<img src="assets/images/astro_bio_pic.jpg" alt="Photo of Breanna Crompvoets" class="about-photo">
+										<p>Hello, and welcome to my page. I'm a PhD candidate at the University of Victoria working with <a href="https://astroherzberg.org/people/helen-kirk/">Dr. Helen Kirk</a> of the Dominion Astrophysical Observatory/NRC - Herzberg. My research focuses on the utilization of different machine learning models to identify Young Stellar Objects in James Webb Space Telescope data, and from there to learn more about the impact of environments on star formation. </p>
+									</div>
+									
+								</div>
+							</section>
+						<!-- One -->
+							<section id="one" class="tiles">
+								<article>
+									<span class="image">
+										<img src="assets/images/carina_webb_small.png" alt="" />
+									</span>
+									<header class="major">
+										<h3><a href="research.html" class="link">Research</a></h3>
+										<p>Star formation efficiency with JWST</p>
+									</header>
+								</article>
+								<article>
+									<span class="image">
+										<img src="assets/images/seshat_logo.png" alt="" />
+									</span>
+									<header class="major">
+										<h3><a class="link">Publications</a></h3>
+										<!-- <p>Resonance orbits in the Kuiper Belt</p> -->
+										<a href="#one" class="button next scrolly">ADS Library</a>
+									</header>
+								</article>
+								<article>
+									<span class="image">
+										<img src="assets/images/astro_bio_pic.jpg" alt="" />
+									</span>
+									<header class="major">
+										<h3><a href="outreach.html" class="link">Science Communication and Outreach</a></h3>
+										<p>From poems to presentations</p>
+									</header>
+								</article>
+							</section>
+
+
+					</div>
+
+				<!-- Contact -->
+					<!-- <section id="contact">
+						<div class="inner">
+							<section>
+								<form method="post" action="#">
+									<div class="fields">
+										<div class="field half">
+											<label for="name">Name</label>
+											<input type="text" name="name" id="name" />
+										</div>
+										<div class="field half">
+											<label for="email">Email</label>
+											<input type="text" name="email" id="email" />
+										</div>
+										<div class="field">
+											<label for="message">Message</label>
+											<textarea name="message" id="message" rows="6"></textarea>
+										</div>
+									</div>
+									<ul class="actions">
+										<li><input type="submit" value="Send Message" class="primary" /></li>
+										<li><input type="reset" value="Clear" /></li>
+									</ul>
+								</form>
+							</section> 
+							<section class="split">
+								<section>
+									<div class="contact-method">
+										<span class="icon solid alt fa-envelope"></span>
+										<h3>Email</h3>
+										<a href="#">information@untitled.tld</a>
+									</div>
+								</section>
+								<section>
+									<div class="contact-method">
+										<span class="icon solid alt fa-phone"></span>
+										<h3>Phone</h3>
+										<span>(000) 000-0000 x12387</span>
+									</div>
+								</section>
+								<section>
+									<div class="contact-method">
+										<span class="icon solid alt fa-home"></span>
+										<h3>Address</h3>
+										<span>1234 Somewhere Road #5432<br />
+										Nashville, TN 00000<br />
+										United States of America</span>
+									</div>
+								</section>
+							</section>
+						</div>
+					</section> -->
+
+				<!-- Footer -->
+					<footer id="footer">
+						<div class="inner">
+							<ul class="icons">								
+								<li><a href="https://github.com/bcrompvoets" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
+								<li><a href="https://linkedin.com/in/breanna-crompvoets/" class="icon brands alt fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
+							</ul>
+							<ul class="copyright">
+								<li>&copy; B. L. Crompvoets</li><li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
+							</ul>
+						</div>
+					</footer>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/jquery.scrolly.min.js"></script>
+			<script src="assets/js/jquery.scrollex.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+
+	</body>
 </html>
